@@ -1,0 +1,219 @@
+/* Main Header */
+
+ 
+.portfolio-header {
+  width: 100%;
+  height: 62px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: transparent;
+  border-bottom: none;
+}
+
+/* Header Container */
+
+ .header-container {
+  width: 100%;
+  max-width: 1280px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+/* Brand */
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.brand-logo {
+  font-size: 34px;
+  font-weight: 900;
+  letter-spacing: -3px;
+
+  background: linear-gradient(
+    135deg,
+    #5016e8,
+    #078cf5
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.brand-name {
+  font-size: 19px;
+  font-weight: 750;
+  color: #11152f;
+  white-space: nowrap;
+}
+
+/* Navigation */
+
+.header-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  padding: 11px 15px;
+
+  border-radius: 30px;
+
+  text-decoration: none;
+  color: #15172e;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  white-space: nowrap;
+
+  transition: all 0.3s ease;
+}
+
+.nav-item:hover {
+  color: #5317e9;
+  background: #f2edff;
+}
+
+/* Active Navigation */
+
+.nav-item.active {
+  color: #ffffff;
+
+  background: linear-gradient(
+    110deg,
+    #6415ec,
+    #087ff2
+  );
+
+  box-shadow: 0 4px 12px rgba(93, 43, 230, 0.2);
+}
+
+.nav-item.active:hover {
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Download CV */
+
+.download-cv-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  padding: 12px 20px;
+
+  border-radius: 30px;
+
+  background: linear-gradient(
+    110deg,
+    #6415ec,
+    #087ff2
+  );
+
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  text-decoration: none;
+  white-space: nowrap;
+
+  transition: all 0.3s ease;
+}
+
+.download-cv-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(93, 43, 230, 0.25);
+}
+
+/* Tablet Responsive */
+
+@media (max-width: 1100px) {
+  .header-container {
+    gap: 12px;
+    padding: 0 20px;
+  }
+
+  .brand-name {
+    font-size: 15px;
+  }
+
+  .header-navigation {
+    gap: 2px;
+  }
+
+  .nav-item {
+    padding: 10px 8px;
+    font-size: 12px;
+  }
+
+  .download-cv-btn {
+    padding: 10px 12px;
+    font-size: 11px;
+  }
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 760px) {
+  .portfolio-header {
+    height: auto;
+  }
+
+  .header-container {
+    min-height: 70px;
+    flex-wrap: wrap;
+    padding: 10px 16px;
+    gap: 12px;
+  }
+
+  .brand-logo {
+    font-size: 28px;
+  }
+
+  .brand-name {
+    font-size: 14px;
+  }
+
+  .header-navigation {
+    order: 3;
+    width: 100%;
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding-bottom: 5px;
+  }
+
+  .header-navigation::-webkit-scrollbar {
+    display: none;
+  }
+
+  .nav-item {
+    flex-shrink: 0;
+  }
+
+  .download-cv-btn {
+    margin-left: auto;
+  }
+}

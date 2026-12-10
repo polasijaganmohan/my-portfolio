@@ -1,0 +1,236 @@
+.ec-section {
+  width: 100%;
+  padding: 0.5rem 2.5rem 2rem 2.5rem;
+  background: transparent;
+  box-sizing: border-box;
+}
+
+.ec-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.15fr 1.1fr 1.15fr;
+  gap: 1.15rem;
+  align-items: stretch;
+}
+.ec-card {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(10px);
+  border-radius: 0.95rem;
+  padding: 1.1rem 1.3rem;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+  text-align: left;
+  box-sizing: border-box;
+}
+/* Card 1: Experience & Education */
+.ec-card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 0.85rem;
+}
+
+.ec-header-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 0.45rem;
+  background: #e0e7ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ec-card-header h3 {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.exp-edu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.exp-edu-item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.item-left {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+}
+
+.item-dot {
+  margin-top: 0.25rem;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.blue-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #2563eb;
+  margin-top: 0.35rem;
+}
+
+.indigo-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #e0e7ff;
+}
+
+.exp-edu-item h4 {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1.25;
+}
+
+.exp-edu-item p {
+  margin: 0.12rem 0 0 0;
+  font-size: 0.68rem;
+  color: #64748b;
+}
+
+.item-date {
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: #475569;
+  white-space: nowrap;
+}
+
+/* Card 2: Testimonial Quote */
+.testimonial-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.92) 65%, rgba(241, 245, 255, 0.88) 100%);
+}
+
+.quote-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.quote-icon {
+  margin-bottom: 0.35rem;
+}
+
+.quote-text {
+  margin: 0 0 0.45rem 0;
+  font-size: 0.74rem;
+  font-style: italic;
+  color: #1e293b;
+  line-height: 1.45;
+}
+
+.quote-author {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #334155;
+  align-self: flex-end;
+}
+
+.quote-avatar-wrapper {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #e0e7ff;
+  background: #dbeafe;
+  flex-shrink: 0;
+}
+
+.quote-avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Card 3: Let's Work Together CTA */
+.cta-card {
+  background: linear-gradient(135deg, #1d4ed8 0%, #3730a3 55%, #1e1b4b 100%);
+  color: #ffffff;
+  border: none;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-icon-box {
+  width: 38px;
+  height: 38px;
+  border-radius: 0.65rem;
+  background: rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+
+.cta-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.cta-content h3 {
+  margin: 0 0 0.3rem 0;
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.cta-content p {
+  margin: 0 0 0.8rem 0;
+  font-size: 0.72rem;
+  color: #dbeafe;
+  line-height: 1.4;
+}
+
+.send-msg-btn {
+  align-self: flex-end;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.45rem 1.05rem;
+  border-radius: 9999px;
+  background: #ffffff;
+  color: #1e1b4b;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.send-msg-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.28);
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1024px) {
+  .ec-container {
+    grid-template-columns: 1fr;
+  }
+}
