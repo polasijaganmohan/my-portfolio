@@ -1,4 +1,8 @@
 .top-hero-wrapper {
   width: 100%;
-  background: linear-gradient(125deg, #f0f4ff 0%, #f8faff 45%, #dbeafe 100%);
+  max-width: none;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
 }
