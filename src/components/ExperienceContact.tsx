@@ -25,7 +25,7 @@ export const ExperienceContact: React.FC = () => {
                   <p>React Native &amp; Web Development</p>
                 </div>
               </div>
-              <span className="item-date">2022 – Present</span>
+              <span className="item-date">2019 – 2025</span>
             </div>
 
             <div className="exp-edu-item">
@@ -34,8 +34,8 @@ export const ExperienceContact: React.FC = () => {
                   <FaGraduationCap size={11} color="#4f46e5" />
                 </span>
                 <div>
-                  <h4>B.Tech in Computer Science</h4>
-                  <p>Engineering Graduate</p>
+                  <h4>MCA - Masters in Computer Applications</h4>
+                  <p>Post Graduate</p>
                 </div>
               </div>
               <span className="item-date">2018 – 2022</span>

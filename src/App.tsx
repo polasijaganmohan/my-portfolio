@@ -5,6 +5,7 @@ import bgCover from './assets/background.jpg';
 import { Aboutscreen } from './components/pages/AboutScreen';
 import { Header } from './components/Header'; 
 import MyCoreSkills from './components/pages/MyCoreSkills';
+import LetsConnect from './components/pages/LetsConnect';
 function App() {
 
   return (
@@ -29,7 +30,7 @@ function App() {
           <Route path="/projectScreen" element={<HomeScreen />} />
           <Route path="/experienceScreen" element={<HomeScreen />} />
           <Route path="/testimonials" element={<HomeScreen />} />
-          <Route path="/contact" element={<HomeScreen />} />
+          <Route path="/letsConnect" element={<LetsConnect />} />
         </Routes>
       
     </div>

@@ -17,7 +17,7 @@ const navigationItems: NavigationItem[] = [
   // { label: "Projects", href: "/projectScreen" },
   // { label: "Experience", href: "/experienceScreen" },
   // { label: "Testimonials", href: "/testimonials" },
-  { label: "Contact", href: "/contact" },
+  { label: "Connect", href: "/letsConnect" },
 ];
 
 export const Header: React.FC = () => {
