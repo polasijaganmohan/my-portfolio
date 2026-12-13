@@ -2,6 +2,8 @@ import React from "react";
 import "./Header.css";
 import { FaHome } from "react-icons/fa";
 import { FaDownload } from "react-icons/fa6";
+import { Link } from "react-router";
+import reactNativeDeveloperPdf from "../assets/public/React_nativeDeveloper.pdf";
 
 interface NavigationItem {
   label: string;
@@ -9,16 +11,19 @@ interface NavigationItem {
 }
 
 const navigationItems: NavigationItem[] = [
-  { label: "Home", href: "#home" },
-  { label: "About", href: "#about" },
-  { label: "Skills", href: "#skills" },
-  { label: "Projects", href: "#projects" },
-  { label: "Experience", href: "#experience" },
-  { label: "Testimonials", href: "#testimonials" },
-  { label: "Contact", href: "#contact" },
+  { label: "Home", href: "/" },
+  { label: "About", href: "/aboutScreen" },
+  { label: "Skills", href: "/myCoreSkills" },
+  // { label: "Projects", href: "/projectScreen" },
+  // { label: "Experience", href: "/experienceScreen" },
+  // { label: "Testimonials", href: "/testimonials" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export const Header: React.FC = () => {
+    const downloadFileName = "Jaganmohan_Polasi_Senior_React_Native_Developer.pdf";
+
+
   return (
     <header className="portfolio-header">
       <div className="header-container">
@@ -37,20 +42,25 @@ export const Header: React.FC = () => {
           className="header-navigation"
           aria-label="Main navigation"
         >
+           
           {navigationItems.map((item, index) => (
-            <a
+            <Link
               key={item.label}
-              href={item.href}
-              className={`nav-item ${index === 0 ? "active" : ""}`}
+              to={item.href}
+              className="learn-more-btn"
             >
-              {index === 0 && <FaHome size= {18}/>}
+              {index === 0 && <FaHome size={18} />}
               {item.label}
-            </a>
+            </Link>
           ))}
         </nav>
 
         {/* Download CV */}
-        <a href="/resume.pdf" download className="download-cv-btn">
+
+        <a   
+          href={reactNativeDeveloperPdf}
+          download={downloadFileName}
+           className="download-cv-btn">
           <FaDownload size={14} color="#ffffff" style={{ color: '#ffffff', fill: '#ffffff' }} />
           <span>Download CV</span>
         </a>

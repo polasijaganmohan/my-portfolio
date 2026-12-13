@@ -1,29 +1,35 @@
 import React from 'react';
 import './AboutSkillsJourney.css';
-import { FaUser, FaRocket, FaLaptopCode, FaNodeJs } from 'react-icons/fa6';
-import { FaReact } from 'react-icons/fa';
+import {
+  FaReact,
+  FaAws,
+  FaGitAlt,
+} from 'react-icons/fa';
+
 import {
   SiTypescript,
   SiJavascript,
-  SiExpress,
-  SiFirebase,
   SiTailwindcss,
+   SiFirebase,
 } from 'react-icons/si';
+import { FaUser, FaRocket, FaLaptopCode } from 'react-icons/fa6';
 import { GiTrophyCup } from 'react-icons/gi';
+import { Link } from 'react-router';
 
 const SKILLS = [
-  { name: 'React.js', Icon: FaReact, color: '#06b6d4', size: 26 },
-  { name: 'React Native', Icon: FaReact, color: '#3b82f6', size: 26 },
-  { name: 'TypeScript', Icon: SiTypescript, color: '#2563eb', size: 24 },
-  { name: 'JavaScript', Icon: SiJavascript, color: '#eab308', size: 24 },
-  { name: 'Node.js', Icon: FaNodeJs, color: '#16a34a', size: 26 },
-  { name: 'Express.js', Icon: SiExpress, color: '#1e293b', size: 24 },
-  { name: 'Firebase', Icon: SiFirebase, color: '#f59e0b', size: 24 },
-  { name: 'Tailwind CSS', Icon: SiTailwindcss, color: '#0ea5e9', size: 26 },
+  { name: 'React.js', Icon: FaReact, color: '#61DAFB', size: 26 },
+  { name: 'React Native', Icon: FaReact, color: '#087EA4', size: 26 },
+  { name: 'TypeScript', Icon: SiTypescript, color: '#3178C6', size: 24 },
+  { name: 'JavaScript', Icon: SiJavascript, color: '#F7DF1E', size: 24 },
+  { name: 'AWS', Icon: FaAws, color: '#FF9900', size: 28 },
+  { name: 'Firebase', Icon: SiFirebase, color: '#FFCA28', size: 24 },
+  { name: 'CI/CD', Icon: FaGitAlt, color: '#F05032', size: 26 },
+  { name: 'Tailwind CSS', Icon: SiTailwindcss, color: '#06B6D4', size: 26 },
+   
 ];
 
 const JOURNEY_STATS = [
-  { value: '4+', label: 'Years Experience' },
+  { value: '6', label: 'Years Experience' },
   { value: '10+', label: 'Projects' },
   { value: '100%', label: 'Dedication' },
 ];
@@ -46,10 +52,11 @@ export const AboutSkillsJourney: React.FC = () => {
               dashboards and scalable solutions. I love learning new
               technologies and turning ideas into powerful digital products.
             </p>
-
-            <a href="#experience" className="learn-more-btn">
+              
+            <Link to="/aboutScreen" className="learn-more-btn">
               Learn More →
-            </a>
+            </Link>
+            
           </div>
 
           <div className="about-graphic">
@@ -74,6 +81,10 @@ export const AboutSkillsJourney: React.FC = () => {
               </div>
             ))}
           </div>
+              
+            <Link to="/myCoreSkills" className="learn-more-btn">
+              Learn More →
+            </Link>
         </div>
 
         {/* Card 3: My Journey */}

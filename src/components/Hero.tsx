@@ -22,12 +22,12 @@ export const Hero: React.FC = () => {
                         Hi, I'm <br />
                         <span className="highlight-name">Jagan Mohan Polasi</span>
                     </h1>
-
-                    <h2 className="hero-subtitle">React Native & Web Developer</h2>
+ 
+                    <h2 className="hero-subtitle">React Native & Full-Stack Developer</h2>
 
                     <p className="hero-description">
-                        I build modern, scalable and user-friendly applications with React,
-                        React Native, TypeScript and cutting-edge technologies.
+                        I build scalable, offline-first mobile and web applications with React Native, React.js, 
+                        JavaScript, and AWS—delivering production-grade solutions across Healthcare, Logistics, and EdTech..
                     </p>
 
                     <div className="hero-buttons">
@@ -114,7 +114,7 @@ export const Hero: React.FC = () => {
                                 <FaBriefcase size={17} style={{ color: '#2563eb', fill: '#2563eb' }} />
                             </div>
                             <div>
-                                <h4>4+ Years</h4>
+                                <h4>6+ Years</h4>   
                                 <p>Experience</p>
                             </div>
                         </div>
@@ -124,7 +124,7 @@ export const Hero: React.FC = () => {
                                 <FaGraduationCap size={19} style={{ color: '#7c3aed', fill: '#7c3aed' }} />
                             </div>
                             <div>
-                                <h4>B.Tech</h4>
+                                <h4>MCA</h4>
                                 <p>Computer Science</p>
                             </div>
                         </div>
@@ -134,8 +134,8 @@ export const Hero: React.FC = () => {
                                 <FaLocationDot size={18} style={{ color: '#2563eb', fill: '#2563eb' }} />
                             </div>
                             <div>
-                                <h4>India</h4>
-                                <p>Open to Opportunities</p>
+                                <h4>Telangana</h4>
+                                <p>Hyderabad</p>
                             </div>
                         </div>
                     </div>

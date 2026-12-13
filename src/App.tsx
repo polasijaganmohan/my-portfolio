@@ -1,15 +1,15 @@
 import './App.css'
-import { AboutSkillsJourney } from './components/AboutSkillsJourney'
-import { ExperienceContact } from './components/ExperienceContact'
-import { FeaturedProjects } from './components/FeaturedProjects'
-import { Header } from './components/Header'
-import { Hero } from './components/Hero'
+import { BrowserRouter, Route, Routes } from 'react-router'
+import HomeScreen from './components/HomeScreen'
 import bgCover from './assets/background.jpg';
-
+import { Aboutscreen } from './components/pages/AboutScreen';
+import { Header } from './components/Header'; 
+import MyCoreSkills from './components/pages/MyCoreSkills';
 function App() {
 
   return (
-      <div className="top-hero-wrapper" 
+    <BrowserRouter>
+    <div className="top-hero-wrapper"
       style={{
         backgroundImage: `url(${bgCover})`,
         backgroundSize: 'cover',
@@ -19,13 +19,21 @@ function App() {
         minHeight: '100vh',
         width: '100%',
       }}
-      >
-        <Header />
-        <Hero />
-        <AboutSkillsJourney />
-        <FeaturedProjects />
-        <ExperienceContact />
-      </div>
+    >
+      <Header />
+      
+        <Routes>
+          <Route path="/" element={<HomeScreen />} />
+          <Route path="/aboutScreen" element={<Aboutscreen />} />
+          <Route path="/myCoreSkills" element={<MyCoreSkills />} />
+          <Route path="/projectScreen" element={<HomeScreen />} />
+          <Route path="/experienceScreen" element={<HomeScreen />} />
+          <Route path="/testimonials" element={<HomeScreen />} />
+          <Route path="/contact" element={<HomeScreen />} />
+        </Routes>
+      
+    </div>
+    </BrowserRouter>
   )
 }
 

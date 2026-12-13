@@ -95,9 +95,9 @@ export const FeaturedProjects: React.FC = () => {
             </div>
           </div>
 
-          <a href="#projects" className="view-all-btn">
-            View All Projects →
-          </a>
+            {/* <a href="#projects" className="view-all-btn">
+              View All Projects →
+            </a> */}
         </div>
 
         {/* 4-Column Project Grid */}
